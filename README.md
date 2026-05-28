@@ -17,13 +17,19 @@ I'm a full-stack developer and third-year IT student at Manipal University Jaipu
 
 A gaming-focused decision platform designed to help players compare options, evaluate choices, and make better decisions in one place.
 
-### TaskForge — Task Management System with RBAC
+### SpendLens — AI Spend Audit Tool
 
-A task management application built around role-based access control, structured workflows, and practical full-stack application patterns.
+A free spend audit app for teams tracking AI tooling costs across Cursor, Copilot, Claude, ChatGPT, Gemini, and API usage. Built with Next.js, TypeScript, Supabase, and Vercel, with deterministic audit logic, shareable report URLs, post-result lead capture, abuse controls, and deployment-ready environment workflows.
+
+**Live:** [spendlens-nu.vercel.app](https://spendlens-nu.vercel.app)
 
 ## Open Source
 
-I'm actively contributing across repositories, with merged pull requests covering frontend UI improvements, application logic, and API workflows. I enjoy working inside existing codebases, understanding maintainer expectations, and iterating based on review feedback.
+I contribute small, reviewable fixes to mature codebases, with a focus on tracing real bugs, following maintainer conventions, adding regression coverage where useful, and getting changes through review and CI.
+
+- [Netdata](https://github.com/netdata/netdata): shipped two merged C fixes for [incremental health sum lookup](https://github.com/netdata/netdata/pull/22554) and [Linux `/proc/interrupts` name parsing](https://github.com/netdata/netdata/pull/22556), including targeted regression coverage.
+- [Actual Budget](https://github.com/actualbudget/actual): fixed category-group filtering for budgeted custom reports in a production budgeting application.
+- [EasyResumeMaker](https://github.com/abhi-jithb/EasyResumeMaker): fixed mobile layout overflow on small screens to improve responsive usability.
 
 ## How I Think About Code
 
