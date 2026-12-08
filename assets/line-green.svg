@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="10" viewBox="0 0 1000 10" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="trail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#00FF41" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#39FF6A" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="4" width="1000" height="2" rx="1" fill="#0d3b22"/>
+  <rect y="3" width="280" height="4" rx="2" fill="url(#trail)">
+    <animateTransform attributeName="transform" type="translate" from="-280 0" to="1000 0" dur="2.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect y="3" width="280" height="4" rx="2" fill="url(#trail)" opacity="0.55">
+    <animateTransform attributeName="transform" type="translate" from="-280 0" to="1000 0" dur="2.8s" begin="1.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
