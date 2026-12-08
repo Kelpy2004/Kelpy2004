@@ -98,20 +98,21 @@ Merged pull requests across production open-source codebases — tracing real bu
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Kelpy2004&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="stats" />
+  <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kelpy2004&theme=tokyonight" alt="profile summary" />
+</p>
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kelpy2004&theme=tokyonight" alt="stats" />
   <img width="48%" src="https://streak-stats.demolab.com/?user=Kelpy2004&hide_border=true&theme=tokyonight" alt="streak" />
 </p>
 
 <p align="center">
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kelpy2004&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="top languages" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kelpy2004&theme=tokyonight" alt="most used languages" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kelpy2004&theme=tokyonight" alt="repos per language" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Kelpy2004&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kelpy2004&theme=tokyo-night&hide_border=true&area=true&radius=16" alt="activity graph" width="95%" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kelpy2004&theme=tokyonight&utcOffset=5.5" alt="productive time" />
 </p>
 
 ---
