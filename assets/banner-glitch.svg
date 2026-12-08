@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Aryan Katiyar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#021a0e"/>
+      <stop offset="0.55" stop-color="#010a06"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <pattern id="scan" width="3" height="4" patternUnits="userSpaceOnUse">
+      <rect width="3" height="1.6" y="0" fill="#000000" opacity="0.45"/>
+    </pattern>
+    <clipPath id="b1"><rect x="0" y="66" width="1000" height="16"/></clipPath>
+    <clipPath id="b2"><rect x="0" y="92" width="1000" height="13"/></clipPath>
+    <clipPath id="b3"><rect x="0" y="108" width="1000" height="11"/></clipPath>
+  </defs>
+
+  <!-- background -->
+  <rect width="1000" height="200" fill="url(#bg)"/>
+
+  <!-- flickering matrix blocks -->
+  <g fill="#00FF41">
+    <rect x="70" y="34" width="46" height="5" opacity="0"><animate attributeName="opacity" values="0;0.55;0;0.3;0" dur="2.9s" repeatCount="indefinite"/></rect>
+    <rect x="150" y="160" width="28" height="5" opacity="0"><animate attributeName="opacity" values="0;0.4;0;0.6;0" dur="2.1s" begin="0.4s" repeatCount="indefinite"/></rect>
+    <rect x="830" y="44" width="70" height="5" opacity="0"><animate attributeName="opacity" values="0;0.5;0;0.25;0" dur="3.4s" begin="0.9s" repeatCount="indefinite"/></rect>
+    <rect x="884" y="158" width="40" height="5" opacity="0"><animate attributeName="opacity" values="0;0.6;0;0.35;0" dur="2.5s" begin="1.3s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- GLITCH TITLE -->
+  <g font-family="'Courier New', Consolas, monospace" font-weight="700" font-size="60" text-anchor="middle" letter-spacing="2">
+    <!-- green channel -->
+    <text x="500" y="104" fill="#00FF41" opacity="0.9">ARYAN KATIYAR
+      <animateTransform attributeName="transform" type="translate" values="0 0;-5 0;3 0;-2 0;0 0;5 0;-3 0;0 0" keyTimes="0;0.08;0.16;0.26;0.4;0.6;0.8;1" dur="2.6s" repeatCount="indefinite"/>
+    </text>
+    <!-- cyan channel -->
+    <text x="500" y="104" fill="#17E8FF" opacity="0.8">ARYAN KATIYAR
+      <animateTransform attributeName="transform" type="translate" values="0 0;5 0;-4 0;2 0;0 0;-5 0;3 0;0 0" keyTimes="0;0.08;0.16;0.26;0.4;0.6;0.8;1" dur="2.6s" repeatCount="indefinite"/>
+    </text>
+    <!-- white main -->
+    <text x="500" y="104" fill="#f2fff7">ARYAN KATIYAR</text>
+    <!-- slice glitches -->
+    <g clip-path="url(#b1)">
+      <text x="500" y="104" fill="#ffffff">ARYAN KATIYAR
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-22 0;0 0;16 0;0 0;0 0" keyTimes="0;0.42;0.47;0.52;0.57;0.62;1" dur="3.3s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <g clip-path="url(#b2)">
+      <text x="500" y="104" fill="#00FF41">ARYAN KATIYAR
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;26 0;0 0;-14 0;0 0;0 0" keyTimes="0;0.66;0.71;0.76;0.81;0.86;1" dur="3.3s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <g clip-path="url(#b3)">
+      <text x="500" y="104" fill="#17E8FF">ARYAN KATIYAR
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-18 0;0 0;0 0" keyTimes="0;0.2;0.25;0.3;1" dur="4.1s" repeatCount="indefinite"/>
+      </text>
+    </g>
+  </g>
+
+  <!-- subtitle -->
+  <text x="500" y="150" font-family="'Courier New', Consolas, monospace" font-size="15" fill="#7dffb0" text-anchor="middle" letter-spacing="3" opacity="0.9">Full-Stack Developer &#8226; I build systems, not just features</text>
+
+  <!-- bottom accent line -->
+  <rect x="300" y="168" width="400" height="2" rx="1" fill="#00FF41" opacity="0.55"/>
+
+  <!-- scanline overlay -->
+  <rect width="1000" height="200" fill="url(#scan)" opacity="0.6"/>
+</svg>
