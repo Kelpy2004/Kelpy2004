@@ -1,6 +1,6 @@
 <!-- ============ HERO ============ -->
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00c853&height=180&section=header&text=Aryan%20Katiyar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%E2%80%A2%20I%20build%20systems%2C%20not%20just%20features&descAlignY=63&descSize=17" alt="header" />
+<img width="100%" src="https://raw.githubusercontent.com/Kelpy2004/Kelpy2004/main/assets/banner-glitch.svg" alt="header" />
 <br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=620&height=48&lines=Hey%2C+I'm+Aryan+%F0%9F%91%8B;Full-Stack+Developer;Open-source+contributor;I+build+systems%2C+not+just+features" alt="typing" />
 <br/>
