@@ -1,6 +1,6 @@
 <!-- ============ HERO ============ -->
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/Kelpy2004/Kelpy2004/main/assets/banner-glitch.svg" alt="header" />
+<img width="100%" src="https://raw.githubusercontent.com/Kelpy2004/Kelpy2004/main/assets/banner-glitch.svg?v=2" alt="header" />
 <br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=2EA043&center=true&vCenter=true&width=620&height=48&lines=Hey%2C+I'm+Aryan+%F0%9F%91%8B;Full-Stack+Developer;Open-source+contributor;I+build+systems%2C+not+just+features" alt="typing" />
 <br/>
