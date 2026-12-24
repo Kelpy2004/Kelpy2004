@@ -37,7 +37,7 @@
 <br/>
 <img src="https://readme-typing-svg.demolab.com?font=Satisfy&size=32&pause=1200&color=2EA043&center=true&vCenter=true&repeat=false&width=460&height=46&lines=what+I'm+up+to+%F0%9F%9A%80" alt="up to" />
 <br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=8B949E&center=true&vCenter=true&width=760&height=38&lines=%F0%9F%8C%B1+Open+source%3A+~13+merged+PRs+across+8+repos;...+Netdata+%C2%B7+Strapi+%C2%B7+Medusa+%C2%B7+ActualBudget;%F0%9F%92%BC+ex+Frontend+Intern+%40+Venture+Launcher+(React%2FTS)" alt="up to detail" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=8B949E&center=true&vCenter=true&width=760&height=38&lines=%F0%9F%8C%B1+Open+source%3A+~21+merged+PRs+across+12+repos;...+Netdata+%C2%B7+Strapi+%C2%B7+Medusa+%C2%B7+ActualBudget;%F0%9F%92%BC+ex+Frontend+Intern+%40+Venture+Launcher+(React%2FTS)" alt="up to detail" />
 <br/><br/>
 <a href="https://github.com/netdata/netdata"><img src="https://img.shields.io/badge/Netdata-0D1117?style=flat&logo=netdata&logoColor=3FB950" alt="netdata" /></a>&nbsp;<a href="https://github.com/strapi/strapi"><img src="https://img.shields.io/badge/Strapi-0D1117?style=flat&logo=strapi&logoColor=3FB950" alt="strapi" /></a>&nbsp;<a href="https://github.com/medusajs/medusa"><img src="https://img.shields.io/badge/Medusa-0D1117?style=flat&logo=medusa&logoColor=3FB950" alt="medusa" /></a>&nbsp;<a href="https://github.com/actualbudget/actual"><img src="https://img.shields.io/badge/ActualBudget-0D1117?style=flat&logoColor=3FB950" alt="actualbudget" /></a>
 </div>
